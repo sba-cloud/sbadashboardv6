@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>School Based Assessment Dashboard</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    height:100%;
+    width:100%;
+    font-family:"Segoe UI",Arial,sans-serif;
+    background:#f4f6f9;
+}
+
+/* Page Layout */
+body{
+    display:flex;
+    flex-direction:column;
+}
+
+/* Header */
+header{
+    background:#0F4C81;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    padding:12px 30px;
+    box-shadow:0 2px 10px rgba(0,0,0,.2);
+    z-index:100;
+}
+
+.logo{
+    width:70px;
+    height:70px;
+    background:#fff;
+    border-radius:8px;
+    padding:5px;
+    margin-right:20px;
+    object-fit:contain;
+}
+
+.header-text h1{
+    font-size:25px;
+    font-weight:700;
+    margin-bottom:5px;
+}
+
+.header-text p{
+    font-size:14px;
+    opacity:.95;
+}
+
+/* Dashboard */
+
+.dashboard-container{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    padding:10px;
+}
+
+.dashboard-title{
+    background:#fff;
+    color:#0F4C81;
+    font-size:18px;
+    font-weight:600;
+    padding:15px 20px;
+    border-radius:10px 10px 0 0;
+    box-shadow:0 2px 8px rgba(0,0,0,.12);
+}
+
+.dashboard{
+    flex:1;
+    background:#fff;
+    border-radius:0 0 10px 10px;
+    overflow:hidden;
+    box-shadow:0 5px 18px rgba(0,0,0,.12);
+}
+
+.dashboard iframe{
+    width:100%;
+    height:100%;
+    border:none;
+}
+
+/* Footer */
+
+footer{
+    background:#fff;
+    padding:10px;
+    text-align:center;
+    color:#666;
+    font-size:13px;
+    border-top:1px solid #ddd;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    text-align:center;
+    padding:15px;
+}
+
+.logo{
+    margin-right:0;
+    margin-bottom:10px;
+    width:60px;
+    height:60px;
+}
+
+.header-text h1{
+    font-size:22px;
+}
+
+.header-text p{
+    font-size:14px;
+}
+
+.dashboard-title{
+    font-size:18px;
+    text-align:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img
+class="logo"
+src="https://mgn1.kp.gov.pk/storage/media/2026/05/file_6a0eac2249fbd6.36293443.jpg"
+alt="Elementary & Secondary Education Department">
+
+<div class="header-text">
+
+<h1>Elementary & Secondary Education Department</h1>
+
+<p>Government of Khyber Pakhtunkhwa</p>
+
+</div>
+
+</header>
+
+<div class="dashboard-container">
+
+<div class="dashboard-title">
+School Based Assessment Dashboard
+</div>
+
+<div class="dashboard">
+
+<iframe
+title="School Based Assessment Dashboard"
+src="https://app.powerbi.com/reportEmbed?reportId=db2418d6-0797-4af0-a6e6-6de993278ad7&autoAuth=true&embeddedDemo=true"
+allowfullscreen="true">
+</iframe>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Government of Khyber Pakhtunkhwa | Elementary & Secondary Education Department | Powered by Microsoft Power BI
+
+</footer>
+
+</body>
+</html>
